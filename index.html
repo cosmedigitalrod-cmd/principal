@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DigitalRod - Soluciones digitales profesionales en Chile. Diseño web, desarrollo de aplicaciones y servicios IT a medida.">
+  <meta property="og:title" content="DigitalRod - Tu socio en soluciones digitales">
+  <meta property="og:description" content="Diseño web, apps y servicios IT. Transformamos tus ideas en realidad digital.">
+  <meta property="og:type" content="website">
+  <title>DigitalRod - Soluciones Digitales</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">DigitalRod</span>
+      </a>
+      <nav class="nav">
+        <a href="#servicios">Servicios</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#testimonios">Testimonios</a>
+        <a href="#contacto" class="btn btn-sm btn-primary">Hablar por WhatsApp</a>
+      </nav>
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú">☰</button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#testimonios">Testimonios</a>
+      <a href="#contacto" class="btn btn-primary btn-full">Hablar por WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-badge">
+        <span>🚀</span> Servicios IT en Chile
+      </div>
+      <h1 class="hero-title">
+        Tu socio en <span class="highlight">soluciones digitales</span>
+      </h1>
+      <p class="hero-subtitle">
+        Diseñamos y desarrollamos web, apps y sistemas a medida. 
+        Calidad profesional, precios accesibles, entrega puntual.
+      </p>
+      <div class="hero-cta">
+        <a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20un%20proyecto" target="_blank" class="btn btn-primary btn-lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.153a5.34 5.34 0 0 1-5.338-5.338 5.335 5.335 0 0 1 5.338-5.338 5.34 5.34 0 0 1 5.337 5.338c0 2.95-2.388 5.338-5.337 5.338m5.215-6.105c.198.102.297.227.397.364.05.069.1.177.15.284.05.108.1.29.05.447-.05.158-.2.248-.447.248a4.65 4.65 0 0 1-1.684-.248 3.79 3.79 0 0 1-1.335-.744 3.78 3.78 0 0 1-.893-1.188c-.1-.199-.05-.347 0-.496.05-.149.1-.297.198-.446.1-.148.2-.297.347-.347.149-.05.297-.05.446 0 .149.05.297.148.446.347.1.1.2.199.297.347.1.149.198.297.297.347.1.05.2.05.347 0 .149-.05.297-.149.496-.248.2-.1.397-.149.595-.149.199 0 .397.05.595.149.2.1.347.198.496.347.149.149.297.297.347.496.05.149.05.297 0 .496-.05.149-.1.297-.2.446-.1.149-.198.297-.347.446-.149.1-.297.199-.446.248z"/></svg>
+          Cotizar por WhatsApp
+        </a>
+        <a href="#servicios" class="btn btn-outline btn-lg">Ver servicios</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Proyectos entregados</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Clientes satisfechos</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num">24h</span>
+          <span class="stat-label">Tiempo de respuesta</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-bg-shape"></div>
+  </section>
+
+  <!-- Servicios -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Servicios</span>
+        <h2 class="section-title">Soluciones para cada necesidad</h2>
+        <p class="section-subtitle">Desde una landing page hasta un sistema completo. We tech to your size.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🌐</div>
+          <h3>Diseño Web</h3>
+          <p>Landing pages, blogs y sitios corporativos. Diseño moderno, responsive y optimizado para SEO.</p>
+          <ul class="service-features">
+            <li>✓ Diseño personalizado</li>
+            <li>✓ Responsive (móvil/tablet/desktop)</li>
+            <li>✓ SEO básico incluido</li>
+            <li>✓ Entrega en 5-10 días</li>
+          </ul>
+          <span class="service-price">Desde $150 USD</span>
+        </div>
+        <div class="service-card featured">
+          <div class="featured-badge">Más popular</div>
+          <div class="service-icon">💻</div>
+          <h3>Web + Sistema</h3>
+          <p>Sitio web conectado a una base de datos. Gestión de clientes, inventarios, pedidos y más.</p>
+          <ul class="service-features">
+            <li>✓ Todo lo de Diseño Web</li>
+            <li>✓ Panel de administración</li>
+            <li>✓ Base de datos personalizada</li>
+            <li>✓ Autogestión total</li>
+          </ul>
+          <span class="service-price">Desde $400 USD</span>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📱</div>
+          <h3>App Móvil</h3>
+          <p>Aplicaciones móviles para iOS y Android. Prototipado rápido y desarrollo nativo o multiplataforma.</p>
+          <ul class="service-features">
+            <li>✓ iOS + Android</li>
+            <li>✓ Diseño UI/UX profesional</li>
+            <li>✓ Publicación en tiendas</li>
+            <li>✓ Mantenimiento incluido</li>
+          </ul>
+          <span class="service-price">Desde $800 USD</span>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🛡️</div>
+          <h3>Soporte IT</h3>
+          <p>Mantén tu negocio seguro y funcionando. Backup, seguridad, actualizaciones y soporte remoto.</p>
+          <ul class="service-features">
+            <li>✓ Monitoreo 24/7</li>
+            <li>✓ Respaldos automáticos</li>
+            <li>✓ Soporte remoto</li>
+            <li>✓ help desk incluido</li>
+          </ul>
+          <span class="service-price">Desde $80 USD/mes</span>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">☁️</div>
+          <h3>Cloud & Hosting</h3>
+          <p>Configuramos tu infraestructura en la nube. Dominio, hosting, certificados SSL y部署.</p>
+          <ul class="service-features">
+            <li>✓ Configuración de dominio</li>
+            <li>✓ Certificado SSL gratis</li>
+            <li>✓ Deploy automático</li>
+            <li>✓ CDN y velocidad</li>
+          </ul>
+          <span class="service-price">Desde $30 USD/mes</span>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">🎨</div>
+          <h3>Branding Digital</h3>
+          <p>Logo, paleta de colores, tipografía y manual de marca. Presencia profesional de inicio.</p>
+          <ul class="service-features">
+            <li>✓ Diseño de logo</li>
+            <li>✓ Paleta de colores</li>
+            <li>✓ Tipografías</li>
+            <li>✓ Manual de marca PDF</li>
+          </ul>
+          <span class="service-price">Desde $100 USD</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Proceso -->
+  <section class="section section-dark" id="proceso">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Proceso</span>
+        <h2 class="section-title">Así trabajamos</h2>
+        <p class="section-subtitle">Un proceso transparente, paso a paso, sin sorpresas.</p>
+      </div>
+      <div class="process-steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>Cotiza gratis</h3>
+            <p>Cuéntanos tu idea por WhatsApp. Te respondemos en menos de 24 horas con una propuesta clara.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>Diseñamos</h3>
+            <p>Creamos el diseño y te mostramos cómo quedará. Ajustamos hasta que estés 100% conforme.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Desarrollamos</h3>
+            <p>Construimos tu proyecto con código limpio y tecnología moderna. Te mantenemos informado.</p>
+          </div>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div class="step-content">
+            <h3>Entregamos</h3>
+            <p>Publicamos tu proyecto y te capacitamos. Soporte post-entrega incluido.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonios -->
+  <section class="section" id="testimonios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimonios</span>
+        <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"DigitalRod nos construyó una tienda online increíble. Las ventas aumentaron un 40% en el primer mes. 100% recomendables."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">MC</div>
+            <div class="author-info">
+              <strong>María Camila Reyes</strong>
+              <span>Emprendedora, Viña del Mar</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"Teníamos un sistema obsoleto que no funcionaba bien. DigitalRod nos hizo uno nuevo desde cero. Ahora todo fluye perfecto."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">JP</div>
+            <div class="author-info">
+              <strong>Juan Pablo Muñoz</strong>
+              <span>CEO, TechStart Chile</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"La página que nos hicieron es súper rápida y se ve profesional. El equipo fue muy paciente con los cambios que pedimos."</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">CL</div>
+            <div class="author-info">
+              <strong>Claudia López</strong>
+              <span>Directora, Instituto Cultural</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Final -->
+  <section class="cta-section" id="contacto">
+    <div class="container">
+      <div class="cta-content">
+        <h2>¿Tienes un proyecto en mente?</h2>
+        <p>Escríbenos por WhatsApp y te cotizamos sin compromiso. Responde en menos de 24 horas.</p>
+        <a href="https://wa.me/56912345678?text=Hola%2C%20quiero%20cotizar%20un%20proyecto%20con%20DigitalRod" target="_blank" class="btn btn-primary btn-lg cta-btn">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.153a5.34 5.34 0 0 1-5.338-5.338 5.335 5.335 0 0 1 5.338-5.338 5.34 5.34 0 0 1 5.337 5.338c0 2.95-2.388 5.338-5.337 5.338m5.215-6.105c.198.102.297.227.397.364.05.069.1.177.15.284.05.108.1.29.05.447-.05.158-.2.248-.447.248a4.65 4.65 0 0 1-1.684-.248 3.79 3.79 0 0 1-1.335-.744 3.78 3.78 0 0 1-.893-1.188c-.1-.199-.05-.347 0-.496.05-.149.1-.297.198-.446.1-.148.2-.297.347-.347.149-.05.297-.05.446 0 .149.05.297.148.446.347.1.1.2.199.297.347.1.149.198.297.297.347.1.05.2.05.347 0 .149-.05.297-.149.496-.248.2-.1.397-.149.595-.149.199 0 .397.05.595.149.2.1.347.198.496.347.149.149.297.297.347.496.05.149.05.297 0 .496-.05.149-.1.297-.2.446-.1.149-.198.297-.347.446-.149.1-.297.199-.446.248z"/></svg>
+          Escribir por WhatsApp
+        </a>
+        <span class="cta-note">Sin compromiso • Respuesta en menos de 24h</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">⚡</span>
+        <span class="logo-text">DigitalRod</span>
+        <p>Soluciones digitales profesionales en Chile.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Servicios</h4>
+        <a href="#servicios">Diseño Web</a>
+        <a href="#servicios">Web + Sistema</a>
+        <a href="#servicios">App Móvil</a>
+        <a href="#servicios">Soporte IT</a>
+      </div>
+      <div class="footer-links">
+        <h4>Contacto</h4>
+        <a href="https://wa.me/56912345678" target="_blank">WhatsApp</a>
+        <a href="mailto:contacto@digitalrod.cl">contacto@digitalrod.cl</a>
+        <a href="#">Santiago, Chile</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 DigitalRod. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
